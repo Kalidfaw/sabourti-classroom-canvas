@@ -6,19 +6,23 @@
  * Alt text and captions live in `translations.ts` under `screenshots.<id>`.
  */
 
+/** Sabourti screenshot identifiers (13 images, v2.0.0). */
 export type ScreenshotId =
   | "dashboard"
   | "emptyBoard"
   | "lessonRecorder"
+  | "lessonBrowser"
   | "lessonGeometry"
   | "mathInstruments"
   | "conversionTables"
   | "teacherTools"
   | "studentWheel"
   | "curtain"
-  | "welcome";
+  | "backgrounds"
+  | "dasStudioIntegration"
+  | "insertMedia";
 
-/** Docs Asset Studio screenshots, shown only on /apps/docs-asset-studio. */
+/** Docs Asset Studio screenshot identifiers (10 images: 8 existing + 2 new). */
 export type DocsAssetStudioScreenshotId =
   | "dasMainInterface"
   | "dasFileUpload"
@@ -27,7 +31,9 @@ export type DocsAssetStudioScreenshotId =
   | "dasImageSplitting"
   | "dasImageEditor"
   | "dasAppSettings"
-  | "dasExportOptions";
+  | "dasExportOptions"
+  | "dasVideoPlayback"
+  | "dasVideoExtraction";
 
 /** Where on the page a screenshot is shown. Gallery groups live in the Showcase section. */
 export type ScreenshotPlacement = "hero" | "lessons" | "geometry" | "measurement" | "teacher" | "download" | "das";
@@ -56,16 +62,22 @@ export interface DocsAssetStudioScreenshot extends Omit<Screenshot, "id"> {
 /** The fullscreen viewer can cycle through either app's screenshots. */
 export type AnyScreenshot = Screenshot | DocsAssetStudioScreenshot;
 
+/** Local 960px WebP copies, imported so Vite bundles them with hashed URLs. */
 import dashboard960 from "../assets/screenshots/dashboard-960.webp";
 import emptyBoard960 from "../assets/screenshots/empty-board-960.webp";
 import lessonRecorder960 from "../assets/screenshots/Lesson_recorder-960.webp";
+import lessonBrowser960 from "../assets/screenshots/lesson-browser-960.webp";
 import lessonGeometry960 from "../assets/screenshots/lesson-geometry-960.webp";
 import mathInstruments960 from "../assets/screenshots/Mathematical_instruments-960.webp";
 import conversionTables960 from "../assets/screenshots/Conversion_Tables-960.webp";
 import teacherTools960 from "../assets/screenshots/teacher-tools-960.webp";
 import studentWheel960 from "../assets/screenshots/random-student-wheel-960.webp";
 import curtain960 from "../assets/screenshots/curtain-960.webp";
-import welcome960 from "../assets/screenshots/Welcome_page-960.webp";
+import backgrounds960 from "../assets/screenshots/backgrounds-960.webp";
+import dasStudioIntegration960 from "../assets/screenshots/das-studio-integration-960.webp";
+import insertMedia960 from "../assets/screenshots/insert-media-960.webp";
+import dasVideoPlayback960 from "../assets/screenshots/das-video-playback-960.webp";
+import dasVideoExtraction960 from "../assets/screenshots/das-video-extraction-960.webp";
 import dasMainInterface960 from "../assets/screenshots/main-interface-960.webp";
 import dasFileUpload960 from "../assets/screenshots/file-upload-area-960.webp";
 import dasExtractedGallery960 from "../assets/screenshots/extracted-images-gallery-960.webp";
@@ -76,21 +88,27 @@ import dasAppSettings960 from "../assets/screenshots/app-settings-960.webp";
 import dasExportOptions960 from "../assets/screenshots/export-options-960.webp";
 
 /**
- * Local 960px WebP copies, imported so Vite bundles them with hashed URLs.
+ * Local 960px WebP copies keyed by the base name of the original file (no extension).
  * Only the 960px copies are available in this repository; the original uploads
  * and the 1600px copies were not restored, so the viewer shows the 960px image.
  */
 const localImages: Record<string, string> = {
-  dashboard: dashboard960,
-  "empty-board": emptyBoard960,
-  Lesson_recorder: lessonRecorder960,
-  "lesson-geometry": lessonGeometry960,
-  Mathematical_instruments: mathInstruments960,
-  Conversion_Tables: conversionTables960,
-  "teacher-tools": teacherTools960,
-  "random-student-wheel": studentWheel960,
-  curtain: curtain960,
-  Welcome_page: welcome960,
+  "صفحة الرئيسية": dashboard960,
+  "سبورة جديدة جاهزة للدرس": emptyBoard960,
+  "تسجيل الدرس وإعادة تشغيله من البداية": lessonRecorder960,
+  "عارض جديد للدروس مع امكانية تحديد ملفات الدروس و الصول إليها بسهولة و لا حاجة إلى برنامج PowerPoint":
+    lessonBrowser960,
+  "الأشكال الهندسية": lessonGeometry960,
+  "المنقلة والبركار والمسطرة الرقمية  و الكوس": mathInstruments960,
+  "جداول التحويل المدرسية الكتل والمساحات والسعات": conversionTables960,
+  "أدوات الأستاذ": teacherTools960,
+  "عجلة الاختيار العشوائي مع استيراد أسماء التلاميذ من Excel CSV": studentWheel960,
+  "الستارة اسحب الحواف لكشف المحتوى تدريجياً": curtain960,
+  "خلفيات متعددة": backgrounds960,
+  "استديو معالجة المستندات و الإدراج المباشر على السبورة": dasStudioIntegration960,
+  "إدراج الجداول و الملاحظات المختلفة و الصور و الفيديوهات": insertMedia960,
+  "المشاهدة والتعديل": dasVideoPlayback960,
+  "استخراج الفيديوهات من المستندات و الملفات": dasVideoExtraction960,
   "main-interface": dasMainInterface960,
   "file-upload-area": dasFileUpload960,
   "extracted-images-gallery": dasExtractedGallery960,
@@ -101,20 +119,66 @@ const localImages: Record<string, string> = {
   "export-options": dasExportOptions960,
 };
 
+/** Sabourti screenshot entries (13 images), in page order. */
 const entries: Array<Pick<Screenshot, "id" | "file" | "placement" | "width" | "height">> = [
-  { id: "dashboard", file: "dashboard.jpg", placement: "hero", width: 1870, height: 927 },
-  { id: "emptyBoard", file: "empty-board.jpg", placement: "lessons", width: 1600, height: 1000 },
-  { id: "lessonRecorder", file: "Lesson_recorder.jpg", placement: "lessons", width: 1868, height: 928 },
-  { id: "lessonGeometry", file: "lesson-geometry.jpg", placement: "geometry", width: 1600, height: 1000 },
-  { id: "mathInstruments", file: "Mathematical_instruments.jpg", placement: "measurement", width: 1872, height: 929 },
-  { id: "conversionTables", file: "Conversion_Tables.jpg", placement: "measurement", width: 1872, height: 930 },
-  { id: "teacherTools", file: "teacher-tools.jpg", placement: "teacher", width: 1863, height: 926 },
-  { id: "studentWheel", file: "random-student-wheel.jpg", placement: "teacher", width: 1600, height: 1000 },
-  { id: "curtain", file: "curtain.jpg", placement: "teacher", width: 1600, height: 1000 },
-  { id: "welcome", file: "Welcome_page.jpg", placement: "download", width: 1863, height: 931 },
+  { id: "dashboard", file: "صفحة الرئيسية.png", placement: "hero", width: 1870, height: 927 },
+  { id: "emptyBoard", file: "سبورة جديدة جاهزة للدرس.png", placement: "lessons", width: 1600, height: 1000 },
+  { id: "lessonRecorder", file: "تسجيل الدرس وإعادة تشغيله من البداية.png", placement: "lessons", width: 1868, height: 928 },
+  {
+    id: "lessonBrowser",
+    file: "عارض جديد للدروس مع امكانية تحديد ملفات الدروس و الصول إليها بسهولة و لا حاجة إلى برنامج PowerPoint.png",
+    placement: "lessons",
+    width: 1830,
+    height: 925,
+  },
+  { id: "lessonGeometry", file: "الأشكال الهندسية.png", placement: "geometry", width: 1600, height: 1000 },
+  {
+    id: "mathInstruments",
+    file: "المنقلة والبركار والمسطرة الرقمية  و الكوس.png",
+    placement: "measurement",
+    width: 1872,
+    height: 929,
+  },
+  {
+    id: "conversionTables",
+    file: "جداول التحويل المدرسية الكتل والمساحات والسعات.png",
+    placement: "measurement",
+    width: 1872,
+    height: 930,
+  },
+  { id: "teacherTools", file: "أدوات الأستاذ.png", placement: "teacher", width: 1863, height: 926 },
+  {
+    id: "studentWheel",
+    file: "عجلة الاختيار العشوائي مع استيراد أسماء التلاميذ من Excel CSV.png",
+    placement: "teacher",
+    width: 1600,
+    height: 1000,
+  },
+  {
+    id: "curtain",
+    file: "الستارة اسحب الحواف لكشف المحتوى تدريجياً.png",
+    placement: "teacher",
+    width: 1600,
+    height: 1000,
+  },
+  { id: "backgrounds", file: "خلفيات متعددة.png", placement: "lessons", width: 1600, height: 1000 },
+  {
+    id: "dasStudioIntegration",
+    file: "استديو معالجة المستندات و الإدراج المباشر على السبورة.png",
+    placement: "lessons",
+    width: 960,
+    height: 478,
+  },
+  {
+    id: "insertMedia",
+    file: "إدراج الجداول و الملاحظات المختلفة و الصور و الفيديوهات.png",
+    placement: "lessons",
+    width: 1830,
+    height: 925,
+  },
 ];
 
-/** All screenshots in the order they appear on the page (also the viewer's order). */
+/** All Sabourti screenshots in page order (also the viewer's order). */
 export const screenshots: Screenshot[] = entries.map((e) => {
   const base = e.file.replace(/\.[^.]+$/, "");
   const src = localImages[base];
@@ -127,18 +191,22 @@ export const screenshots: Screenshot[] = entries.map((e) => {
   };
 });
 
+/** Showcase groups (lessons, geometry, measurement, teacher). */
 export const showcaseGroups: ShowcaseGroupId[] = ["lessons", "geometry", "measurement", "teacher"];
 
+/** Filter screenshots by placement. */
 export function screenshotsFor(placement: ScreenshotPlacement): Screenshot[] {
   return screenshots.filter((s) => s.placement === placement);
 }
 
+/** Get a screenshot by its ID. */
 export function getScreenshot(id: ScreenshotId): Screenshot {
   const shot = screenshots.find((s) => s.id === id);
   if (!shot) throw new Error(`Unknown screenshot: ${id}`);
   return shot;
 }
 
+/** Docs Asset Studio screenshot entries (8 existing + 2 new), in page order. */
 const dasEntries: Array<Pick<DocsAssetStudioScreenshot, "id" | "file" | "placement" | "width" | "height">> = [
   { id: "dasMainInterface", file: "main-interface.png", placement: "das", width: 960, height: 478 },
   { id: "dasFileUpload", file: "file-upload-area.png", placement: "das", width: 960, height: 331 },
@@ -148,6 +216,14 @@ const dasEntries: Array<Pick<DocsAssetStudioScreenshot, "id" | "file" | "placeme
   { id: "dasImageEditor", file: "image-editor_2.png", placement: "das", width: 960, height: 520 },
   { id: "dasAppSettings", file: "app-settings.png", placement: "das", width: 960, height: 667 },
   { id: "dasExportOptions", file: "export-options.png", placement: "das", width: 960, height: 514 },
+  { id: "dasVideoPlayback", file: "المشاهدة والتعديل.png", placement: "das", width: 960, height: 478 },
+  {
+    id: "dasVideoExtraction",
+    file: "استخراج الفيديوهات من المستندات و الملفات.png",
+    placement: "das",
+    width: 960,
+    height: 479,
+  },
 ];
 
 /** Docs Asset Studio screenshots, in page order (also the viewer's order). */
@@ -163,6 +239,7 @@ export const docsAssetStudioScreenshots: DocsAssetStudioScreenshot[] = dasEntrie
   };
 });
 
+/** Get a Docs Asset Studio screenshot by its ID. */
 export function getDocsAssetStudioScreenshot(id: DocsAssetStudioScreenshotId): DocsAssetStudioScreenshot {
   const shot = docsAssetStudioScreenshots.find((s) => s.id === id);
   if (!shot) throw new Error(`Unknown Docs Asset Studio screenshot: ${id}`);

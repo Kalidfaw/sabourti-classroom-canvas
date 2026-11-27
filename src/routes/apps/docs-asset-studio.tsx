@@ -113,6 +113,7 @@ function DocsAssetStudioPage() {
             <GallerySection lang={lang} />
             <SplittingSection lang={lang} />
             <EditorSection lang={lang} />
+            <VideoSection lang={lang} />
             <ExportToSabourtiSection lang={lang} />
             <SettingsSection lang={lang} />
             <AppDownloads app="docsAssetStudio" copy={translations[lang].docsAssetStudio.downloads} />
@@ -390,6 +391,26 @@ function EditorSection({ lang }: { lang: Lang }) {
         </div>
       </div>
     </section>
+  );
+}
+
+/** Video extraction: pull embedded videos out of documents and review them. */
+function VideoSection({ lang }: { lang: Lang }) {
+  const s = translations[lang].docsAssetStudio.video;
+  return (
+    <DetailSection
+      headingId="das-video-title"
+      eyebrow={s.eyebrow}
+      title={s.title}
+      description={s.description}
+      points={s.points}
+      figure={
+        <div className="grid gap-6">
+          <DasScreenshotFigure id="dasVideoExtraction" sizes="(min-width: 1024px) 45vw, 100vw" />
+          <DasScreenshotFigure id="dasVideoPlayback" sizes="(min-width: 1024px) 45vw, 100vw" />
+        </div>
+      }
+    />
   );
 }
 

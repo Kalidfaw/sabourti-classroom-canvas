@@ -47,30 +47,30 @@ export const siteConfig: {
   apps: {
     sabourti: {
       portable: {
-        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/sabourti-v1.0.0/Sabourati-Portable-1.0.0-x64.zip",
-        version: "1.0.0",
-        fileSize: "106 MB",
+        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/sabourati-v2.0.0/Sabourati-Portable-2.0.0-x64.zip",
+        version: "2.0.0",
+        fileSize: "149 MB",
         requirements: null,
       },
       installer: {
-        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/sabourti-v1.0.0/Sabourati-Setup-1.0.0-x64.exe",
-        version: "1.0.0",
+        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/sabourati-v2.0.0/Sabourati-Setup-2.0.0-x64.exe",
+        version: "2.0.0",
         fileSize: "117 MB",
         requirements: null,
       },
-      web: { url: "/apps/sabourti/online/" },
+      web: { url: "/apps/sabourti/online/index.html" },
     },
     docsAssetStudio: {
       portable: {
-        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/docs-asset-studio-v1.0.0/Docs.Asset.Studio-1.0.0-portable.zip",
-        version: "1.0.0",
-        fileSize: "98.6 MB",
+        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/docs-asset-studio-v2.0.0/Docs.Asset.Studio.Setup.2.0.0.zip",
+        version: "2.0.0",
+        fileSize: "138 MB",
         requirements: null,
       },
       installer: {
-        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/docs-asset-studio-v1.0.0/Docs.Asset.Studio-1.0.0-.exe",
-        version: "1.0.0",
-        fileSize: "108 MB",
+        url: "https://github.com/Kalidfaw/sabourti-classroom-canvas/releases/download/docs-asset-studio-v2.0.0/Docs.Asset.Studio.Setup.2.0.0.exe",
+        version: "2.0.0",
+        fileSize: "109 MB",
         requirements: null,
       },
       android: {

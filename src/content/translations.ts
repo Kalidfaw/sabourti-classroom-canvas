@@ -272,44 +272,56 @@ const ar = {
   },
   screenshots: {
     dashboard: {
-      caption: "شاشة البداية: اختر بين السبورة الرقمية واستوديو المستندات",
-      alt: "لقطة شاشة لشاشة البداية في سبورتي بعنوان «اختر مساحة العمل للبدء»، مع بطاقتين: السبورة الرقمية واستوديو المستندات المتطور.",
+      caption: "الصفحة الرئيسية: مدخل السبورة الرقمية وأدواتها",
+      alt: "لقطة شاشة للصفحة الرئيسية في سبورتي تعرض خيارات الدخول إلى السبورة الرقمية والعمل داخل التطبيق.",
     },
     emptyBoard: {
       caption: "سبورة جديدة جاهزة للدرس",
-      alt: "لقطة شاشة لسبورة بيضاء فارغة، مع شريط الأدوات في الأعلى (أقلام، ممحاة، نص، ألوان وسُمك الخط) وأزرار التنقل بين الصفحات في الأسفل.",
+      alt: "لقطة شاشة لسبورة بيضاء فارغة، مع شريط الأدوات في الأعلى وأزرار التنقل بين الصفحات في الأسفل.",
     },
     lessonRecorder: {
       caption: "تسجيل الدرس وإعادة تشغيله من البداية",
-      alt: "لقطة شاشة لسبورة بخلفية مسطّرة عليها جدول ومثلث ومتوازي مستطيلات وعبارة «سجل دروسك و أعد تشغيلها من البداية»، مع نافذة «إعادة تشغيل الدرس» وأزرار التشغيل وشريط التقدّم.",
+      alt: "لقطة شاشة لسبورة عليها درس، مع عناصر التحكم في تسجيل الدرس وإعادة تشغيله من البداية.",
+    },
+    lessonBrowser: {
+      caption: "عارض جديد للدروس: اختر ملفات الدروس وصل إليها بسهولة دون الحاجة إلى PowerPoint",
+      alt: "لقطة شاشة لعارض الدروس الجديد في سبورتي يتيح تحديد ملفات الدروس والوصول إليها بسهولة دون برنامج PowerPoint.",
     },
     lessonGeometry: {
-      caption: "درس في الهندسة: الأشكال والمحيط",
-      alt: "لقطة شاشة لدرس «الهندسة: الأشكال والمحيط» يعرض مربعاً ودائرة ومثلثاً مع أسمائها، وعبارة «المحيط = مجموع أطوال الأضلاع».",
+      caption: "درس في الهندسة: الأشكال الهندسية",
+      alt: "لقطة شاشة لدرس في الهندسة يعرض أشكالاً هندسية على السبورة مع إمكانية إضافة أسمائها ونصوص الدرس.",
     },
     mathInstruments: {
-      caption: "المنقلة والبركار والمسطرة الرقمية، مع قائمة الأشكال ثنائية وثلاثية الأبعاد",
-      alt: "لقطة شاشة تعرض منقلة ومسطرة مدرّجتين وبركاراً يرسم قوساً على السبورة، مع قائمة الأشكال ثنائية الأبعاد وثلاثية الأبعاد ولوحة أدوات الأستاذ.",
+      caption: "المنقلة والبركار والمسطرة الرقمية والكوس",
+      alt: "لقطة شاشة تعرض المنقلة والبركار والمسطرة الرقمية والكوس على السبورة، مع أدوات هندسية أخرى للدرس.",
     },
     conversionTables: {
       caption: "جداول التحويل المدرسية: الكتل والمساحات والسعات",
-      alt: "لقطة شاشة لثلاثة جداول تحويل على السبورة: وحدات الكتلة من t إلى mg، ووحدات المساحة من km² إلى mm²، ووحدات السعة من hL إلى mL، مع لوحة أدوات الأستاذ مفتوحة.",
+      alt: "لقطة شاشة لجداول التحويل المدرسية على السبورة تشمل وحدات الكتل والمساحات والسعات.",
     },
     teacherTools: {
-      caption: "لوحة أدوات الأستاذ في الواجهة الفرنسية",
-      alt: "لقطة شاشة للوحة «Outils de l’enseignant» بالفرنسية، تضم المؤقت وجداول التحويل والكشّاف والبركار والمسطرة والمنقلة وعجلة الاختيار العشوائي.",
+      caption: "لوحة أدوات الأستاذ",
+      alt: "لقطة شاشة للوحة أدوات الأستاذ في سبورتي التي تجمع وسائل القسم والأدوات المساعدة للشرح.",
     },
     studentWheel: {
       caption: "عجلة الاختيار العشوائي، مع استيراد أسماء التلاميذ من Excel / CSV",
-      alt: "لقطة شاشة لنافذة عجلة الاختيار العشوائي: اختيار القسم، زر استيراد الأسماء من Excel / CSV، قائمة التلاميذ، خيار الدورة العادلة، وعجلة بزر «دوّر».",
+      alt: "لقطة شاشة لنافذة عجلة الاختيار العشوائي مع زر استيراد أسماء التلاميذ من ملف Excel أو CSV.",
     },
     curtain: {
       caption: "الستارة: اسحب الحواف لكشف المحتوى تدريجياً",
-      alt: "لقطة شاشة لسبورة مغطّاة بستارة داكنة مخطّطة، تظهر عليها عبارة «ستارة — اسحب الحواف لكشف المحتوى تدريجيًا».",
+      alt: "لقطة شاشة لسبورة مغطّاة بستارة يمكن سحب حوافها لكشف المحتوى تدريجياً أمام التلاميذ.",
     },
-    welcome: {
-      caption: "شاشة الترحيب عند فتح سبورتي",
-      alt: "لقطة شاشة لشاشة الترحيب في سبورتي: الشعار على خلفية زرقاء داكنة، وعبارة «منصة التدريس الرقمية المتكاملة» وشريط التحميل.",
+    backgrounds: {
+      caption: "خلفيات متعددة للسبورة",
+      alt: "لقطة شاشة تعرض خلفيات متعددة متاحة للسبورة في سبورتي لاختيار الخلفية المناسبة للنشاط.",
+    },
+    dasStudioIntegration: {
+      caption: "استوديو معالجة المستندات والإدراج المباشر على السبورة",
+      alt: "لقطة شاشة تُظهر استوديو معالجة المستندات في سبورتي وإمكانية إدراج المحتوى مباشرة على السبورة.",
+    },
+    insertMedia: {
+      caption: "إدراج الجداول والملاحظات والصور والفيديوهات في الدرس",
+      alt: "لقطة شاشة تُظهر إمكانية إدراج الجداول والملاحظات المختلفة والصور والفيديوهات داخل صفحة الدرس.",
     },
     dasMainInterface: {
       caption: "الشاشة الرئيسية: أفلت المستندات لاستخراج صورها (PDF · XLSX · DOCX · PPTX)",
@@ -321,27 +333,35 @@ const ar = {
     },
     dasExtractedGallery: {
       caption: "المعرض بعد الاستخراج: بطاقات معاينة وأسماء مقترحة وتصنيفات",
-      alt: "لقطة شاشة لمعرض بعد استخراج 78 صورة من ملف PowerPoint: بطاقات بصور مصغرة مع الأبعاد والحجم، شارات تصنيف، أسماء مقترحة بجانب كل صورة، وشريط أدوات للتصدير والتحديد.",
+      alt: "لقطة شاشة لمعرض بعد استخراج الصور من ملف PowerPoint: بطاقات بصور مصغرة مع الأبعاد والحجم، شارات تصنيف، أسماء مقترحة بجانب كل صورة، وشريط أدوات للتصدير والتحديد.",
     },
     dasSelectionTools: {
       caption: "تحديد متعدد مع كشف النسخ المكررة (إطار أحمر) وحذف المحدد مع التراجع",
-      alt: "لقطة شاشة لمعرض Docs Asset Studio بوضع التحديد: صورتان مكررتان من شريحة «Français» بإطار أحمر، شريط أدوات فيه «تحديد الكل» و«عكس» و«حذف»، وإشعار «تم حذف 2 صورة» مع زر «تراجع».",
+      alt: "لقطة شاشة لمعرض Docs Asset Studio بوضع التحديد: صورتان مكررتان بإطار أحمر، شريط أدوات فيه «تحديد الكل» و«عكس» و«حذف»، وإشعار مع زر «تراجع».",
     },
     dasImageSplitting: {
       caption: "تقسيم صورة واحدة تحتوي عدة عناصر إلى صور أصغر بالصفوف والأعمدة",
-      alt: "لقطة شاشة لمحرر الصور في Docs Asset Studio يقسّم صورة «image31» إلى شبكة خلايا (3 أقسام) بخطوط متقطعة: كعكات وأبطال وبطاقات — لإنتاج صور مستقلة من كل خلية.",
+      alt: "لقطة شاشة لمحرر الصور في Docs Asset Studio يقسّم صورة إلى شبكة خلايا بخطوط متقطعة لإنتاج صور مستقلة من كل خلية.",
     },
     dasImageEditor: {
       caption: "محرر الصور: تحديد أي عنصر داخل الصفحة وتصديره",
-      alt: "لقطة شاشة لمحرر الصور في Docs Asset Studio يعرض صفحة كتاب «Français — Semaine 1»، مع إطار تحديد حول صورة داخل الصفحة وأزرار القص والتدوير وممحاة بيضاء.",
+      alt: "لقطة شاشة لمحرر الصور في Docs Asset Studio يعرض صفحة كتاب، مع إطار تحديد حول صورة داخل الصفحة وأزرار القص والتدوير وممحاة بيضاء.",
     },
     dasAppSettings: {
       caption: "الإعدادات: قص الهوامش والتدوير التلقائي، الحد الأدنى للحجم، حساسية التشابه وقالب الأسماء",
-      alt: "لقطة شاشة للوحة «الإعدادات» في Docs Asset Studio: تفعيل القص والتدوير التلقائي، قص الهوامش البيضاء، أصغر حجم للصورة بالكيلوبايت، حساسية كشف التشابه، وقالب الأسماء المقترحة «loc_text».",
+      alt: "لقطة شاشة للوحة «الإعدادات» في Docs Asset Studio: تفعيل القص والتدوير التلقائي، قص الهوامش البيضاء، أصغر حجم للصورة، حساسية كشف التشابه، وقالب الأسماء المقترحة.",
     },
     dasExportOptions: {
       caption: "التصدير: «للسبورة» (موصى به) بملف ZIP، أو منظّم مع فهرس CSV",
-      alt: "لقطة شاشة لنافذة «تصدير الصور المحددة (89)» في Docs Asset Studio: خيار «منظّم + فهرس CSV»، وخيار «للسبورة (موصى به)» بملف ZIP جاهز للاستيراد في سبورتي مع حقل كلمة اختـيارية.",
+      alt: "لقطة شاشة لنافذة تصدير الصور المحددة في Docs Asset Studio: خيار «منظّم + فهرس CSV»، وخيار «للسبورة (موصى به)» بملف ZIP جاهز للاستيراد في سبورتي.",
+    },
+    dasVideoPlayback: {
+      caption: "مشاهدة الفيديوهات المستخرجة وتعديلها",
+      alt: "لقطة شاشة تُظهر مشاهدة الفيديوهات المستخرجة من المستندات وإمكانية تعديلها داخل Docs Asset Studio.",
+    },
+    dasVideoExtraction: {
+      caption: "استخراج الفيديوهات من المستندات والملفات",
+      alt: "لقطة شاشة تُظهر ميزة استخراج الفيديوهات المضمّنة في المستندات والملفات في Docs Asset Studio.",
     },
   },
   teachers: {
@@ -598,6 +618,17 @@ const ar = {
         "تدوير 90° وتكبير وتحريك",
         "تراجع وإعادة لكل تعديل",
         "حفظ التعديل أو الإغلاق دون حفظ",
+      ],
+    },
+    video: {
+      eyebrow: "استخراج الفيديو",
+      title: "استخرج الفيديوهات من مستنداتك وشاهدها",
+      description:
+        "تستخرج Docs Asset Studio الفيديوهات المضمّنة في المستندات والملفات، ثم تتيح لك مشاهدتها وتعديلها قبل استخدامها في دروسك.",
+      points: [
+        "استخراج الفيديوهات من المستندات والملفات",
+        "مشاهدة الفيديوهات المستخرجة",
+        "تعديل الفيديو داخل التطبيق",
       ],
     },
     exportToSabourti: {
@@ -940,44 +971,56 @@ const fr: Dictionary = {
   },
   screenshots: {
     dashboard: {
-      caption: "Écran de démarrage : choisissez entre le tableau numérique et le studio de documents",
-      alt: "Capture d’écran de l’écran de démarrage de Sabourti, « Choisissez votre espace de travail », avec deux cartes : le tableau numérique et le studio de documents avancé.",
+      caption: "Page d’accueil : point d’entrée vers le tableau numérique et ses outils",
+      alt: "Capture d’écran de la page d’accueil de Sabourti montrant les options d’accès au tableau numérique et aux outils de l’application.",
     },
     emptyBoard: {
       caption: "Un nouveau tableau, prêt pour la leçon",
-      alt: "Capture d’écran d’un tableau blanc vide, avec la barre d’outils en haut (stylos, gomme, texte, couleurs et épaisseur du trait) et les boutons de navigation entre les pages en bas.",
+      alt: "Capture d’écran d’un tableau blanc vide, avec la barre d’outils en haut et les boutons de navigation entre les pages en bas.",
     },
     lessonRecorder: {
       caption: "Enregistrer la leçon et la rejouer depuis le début",
-      alt: "Capture d’écran d’un tableau sur fond ligné avec un tableau, un triangle, un pavé droit et la phrase « Enregistrez vos leçons et rejouez-les depuis le début », avec la fenêtre « Rejouer la leçon », ses boutons de lecture et sa barre de progression.",
+      alt: "Capture d’écran d’un tableau avec une leçon, et les commandes pour enregistrer la leçon et la rejouer depuis le début.",
+    },
+    lessonBrowser: {
+      caption: "Nouveau visualiseur de leçons : choisissez vos fichiers facilement, sans PowerPoint",
+      alt: "Capture d’écran du nouveau visualiseur de leçons de Sabourti permettant de sélectionner des fichiers de leçons et d’y accéder facilement sans PowerPoint.",
     },
     lessonGeometry: {
-      caption: "Une leçon de géométrie : les formes et le périmètre",
-      alt: "Capture d’écran de la leçon « Géométrie : les formes et le périmètre » montrant un carré, un cercle et un triangle avec leurs noms, et la phrase « Périmètre = somme des longueurs des côtés ».",
+      caption: "Une leçon de géométrie : les formes géométriques",
+      alt: "Capture d’écran d’une leçon de géométrie montrant des formes géométriques sur le tableau, avec la possibilité d’ajouter leurs noms et le texte de la leçon.",
     },
     mathInstruments: {
-      caption: "Rapporteur, compas et règle numériques, avec le menu des formes 2D et 3D",
-      alt: "Capture d’écran montrant un rapporteur et une règle graduée, un compas qui trace un arc sur le tableau, le menu des formes 2D et 3D et le panneau des outils de l’enseignant.",
+      caption: "Rapporteur, compas, règle numérique et équerre",
+      alt: "Capture d’écran montrant le rapporteur, le compas, la règle numérique et l’équerre sur le tableau, avec d’autres outils de géométrie.",
     },
     conversionTables: {
       caption: "Tableaux de conversion scolaires : masses, aires et capacités",
-      alt: "Capture d’écran de trois tableaux de conversion sur le tableau : unités de masse de t à mg, unités d’aire de km² à mm² et unités de capacité de hL à mL, avec le panneau des outils de l’enseignant ouvert.",
+      alt: "Capture d’écran de tableaux de conversion scolaires sur le tableau couvrant les unités de masse, d’aire et de capacité.",
     },
     teacherTools: {
-      caption: "Le panneau Outils de l’enseignant, en interface française",
-      alt: "Capture d’écran du panneau « Outils de l’enseignant » en français, avec le minuteur, les tableaux de conversion, le projecteur, le compas, la règle, le rapporteur et la roue de tirage au sort.",
+      caption: "Le panneau Outils de l’enseignant",
+      alt: "Capture d’écran du panneau des outils de l’enseignant dans Sabourti, réunissant les instruments de la classe et les outils d’aide à l’explication.",
     },
     studentWheel: {
       caption: "La roue de tirage au sort, avec import des noms des élèves depuis Excel / CSV",
-      alt: "Capture d’écran de la fenêtre de la roue de tirage au sort : choix de la classe, bouton d’import des noms depuis Excel / CSV, liste des élèves, option de tour équitable et roue avec un bouton « Tourner ».",
+      alt: "Capture d’écran de la fenêtre de la roue de tirage au sort avec un bouton d’import des noms des élèves depuis un fichier Excel ou CSV.",
     },
     curtain: {
       caption: "Le rideau : tirez les bords pour dévoiler le contenu progressivement",
-      alt: "Capture d’écran d’un tableau recouvert d’un rideau sombre rayé, avec la consigne « Rideau — tirez les bords pour dévoiler le contenu progressivement ».",
+      alt: "Capture d’écran d’un tableau recouvert d’un rideau dont on peut tirer les bords pour dévoiler le contenu progressivement devant les élèves.",
     },
-    welcome: {
-      caption: "L’écran d’accueil à l’ouverture de Sabourti",
-      alt: "Capture d’écran de l’écran d’accueil de Sabourti : le logo sur fond bleu nuit, la mention « La plateforme d’enseignement numérique intégrée » et la barre de chargement.",
+    backgrounds: {
+      caption: "Plusieurs fonds de tableau",
+      alt: "Capture d’écran montrant plusieurs fonds disponibles pour le tableau dans Sabourti, afin de choisir celui qui convient à l’activité.",
+    },
+    dasStudioIntegration: {
+      caption: "Studio de traitement des documents et insertion directe sur le tableau",
+      alt: "Capture d’écran montrant le studio de traitement des documents dans Sabourti et la possibilité d’insérer le contenu directement sur le tableau.",
+    },
+    insertMedia: {
+      caption: "Insérer tableaux, notes, images et vidéos dans la leçon",
+      alt: "Capture d’écran montrant la possibilité d’insérer des tableaux, diverses notes, des images et des vidéos dans une page de leçon.",
     },
     dasMainInterface: {
       caption: "L’écran d’accueil : déposez vos documents pour en extraire les images (PDF · XLSX · DOCX · PPTX)",
@@ -989,27 +1032,35 @@ const fr: Dictionary = {
     },
     dasExtractedGallery: {
       caption: "La galerie après extraction : aperçus, noms suggérés et catégories",
-      alt: "Capture d’écran de la galerie après extraction de 78 images d’un fichier PowerPoint : cartes avec vignettes, dimensions et poids, badges de catégorie, noms suggérés à côté de chaque image et barre d’outils d’export.",
+      alt: "Capture d’écran de la galerie après extraction d’images d’un fichier PowerPoint : cartes avec vignettes, dimensions et poids, badges de catégorie, noms suggérés et barre d’outils d’export.",
     },
     dasSelectionTools: {
       caption: "Sélection multiple avec détection des doublons (cadre rouge) et suppression avec annulation",
-      alt: "Capture d’écran de la galerie Docs Asset Studio en mode sélection : deux doublons de la diapositive « Français » encadrés en rouge, barre d’outils avec « Tout sélectionner », « Inverser » et « Supprimer », et une notification « 2 images supprimées » avec bouton « Annuler ».",
+      alt: "Capture d’écran de la galerie Docs Asset Studio en mode sélection : deux doublons encadrés en rouge, barre d’outils avec « Tout sélectionner », « Inverser » et « Supprimer », et une notification avec bouton « Annuler ».",
     },
     dasImageSplitting: {
       caption: "Segmentation d’une image composite en images plus petites, en lignes et colonnes",
-      alt: "Capture d’écran de l’éditeur de Docs Asset Studio segmentant l’image « image31 » en grille (3 segments) avec des pointillés : gâteaux, cartes et badges — pour produire une image indépendante par cellule.",
+      alt: "Capture d’écran de l’éditeur de Docs Asset Studio segmentant une image en grille de cellules avec des pointillés, pour produire une image indépendante par cellule.",
     },
     dasImageEditor: {
       caption: "L’éditeur d’images : sélectionnez n’importe quel élément de la page et exportez-le",
-      alt: "Capture d’écran de l’éditeur de Docs Asset Studio affichant la page « Français — Semaine 1 », avec un cadre de sélection autour d’une image de la page et les outils de recadrage, rotation et gomme blanche.",
+      alt: "Capture d’écran de l’éditeur de Docs Asset Studio affichant une page de livre, avec un cadre de sélection autour d’une image et les outils de recadrage, rotation et gomme blanche.",
     },
     dasAppSettings: {
       caption: "Paramètres : rognage et rotation automatiques, taille minimale, similarité et modèle de nommage",
-      alt: "Capture d’écran du panneau « Paramètres » de Docs Asset Studio : rognage et rotation automatiques, marges blanches, taille minimale des images en kilo-octets, sensibilité de détection des similarités et modèle de nommage « loc_text ».",
+      alt: "Capture d’écran du panneau « Paramètres » de Docs Asset Studio : rognage et rotation automatiques, marges blanches, taille minimale des images, sensibilité de détection des similarités et modèle de nommage.",
     },
     dasExportOptions: {
       caption: "Export : « Pour le tableau » (recommandé, ZIP) ou export organisé avec index CSV",
-      alt: "Capture d’écran de la fenêtre « Exporter les images sélectionnées (89) » de Docs Asset Studio : l’option « Organisé + index CSV », et l’option « Pour le tableau (recommandé) » générant un ZIP prêt à importer dans Sabourti, avec un champ de mot-clé facultatif.",
+      alt: "Capture d’écran de la fenêtre d’export des images sélectionnées dans Docs Asset Studio : l’option « Organisé + index CSV » et l’option « Pour le tableau (recommandé) » générant un ZIP prêt à importer dans Sabourti.",
+    },
+    dasVideoPlayback: {
+      caption: "Visionner et modifier les vidéos extraites",
+      alt: "Capture d’écran montrant la vision des vidéos extraites des documents et la possibilité de les modifier dans Docs Asset Studio.",
+    },
+    dasVideoExtraction: {
+      caption: "Extraire les vidéos des documents et des fichiers",
+      alt: "Capture d’écran montrant la fonctionnalité d’extraction des vidéos intégrées dans les documents et les fichiers dans Docs Asset Studio.",
     },
   },
   teachers: {
@@ -1272,6 +1323,17 @@ const fr: Dictionary = {
         "Rotation 90°, zoom et déplacement",
         "Annuler / rétablir pour chaque retouche",
         "Enregistrez la retouche ou fermez sans enregistrer",
+      ],
+    },
+    video: {
+      eyebrow: "Extraction de vidéos",
+      title: "Extrayez les vidéos de vos documents et visionnez-les",
+      description:
+        "Docs Asset Studio extrait les vidéos intégrées dans les documents et les fichiers, puis vous permet de les visionner et de les modifier avant de les utiliser dans vos leçons.",
+      points: [
+        "Extraction des vidéos depuis les documents et les fichiers",
+        "Visionnage des vidéos extraites",
+        "Modification de la vidéo dans l’application",
       ],
     },
     exportToSabourti: {

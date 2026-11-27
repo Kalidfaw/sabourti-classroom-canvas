@@ -75,7 +75,7 @@ export function DownloadSection({ download = siteConfig.download }: { download?:
 
               <div className="space-y-6">
               <ScreenshotFigure
-                id="welcome"
+                id="dashboard"
                 tone="light"
                 sizes="(min-width: 1280px) 440px, (min-width: 1024px) 36vw, 100vw"
               />

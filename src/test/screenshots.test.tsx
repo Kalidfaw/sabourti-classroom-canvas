@@ -13,21 +13,26 @@ function placementOf(file: string) {
 
 describe("app screenshots", () => {
   it("places each uploaded screenshot in the section its filename names", () => {
-    expect(placementOf("dashboard.jpg")).toBe("hero");
-    expect(placementOf("empty-board.jpg")).toBe("lessons");
-    expect(placementOf("Lesson_recorder.jpg")).toBe("lessons");
-    expect(placementOf("lesson-geometry.jpg")).toBe("geometry");
-    expect(placementOf("Mathematical_instruments.jpg")).toBe("measurement");
-    expect(placementOf("Conversion_Tables.jpg")).toBe("measurement");
-    expect(placementOf("teacher-tools.jpg")).toBe("teacher");
-    expect(placementOf("random-student-wheel.jpg")).toBe("teacher");
-    expect(placementOf("curtain.jpg")).toBe("teacher");
-    expect(placementOf("Welcome_page.jpg")).toBe("download");
+    expect(placementOf("صفحة الرئيسية.png")).toBe("hero");
+    expect(placementOf("سبورة جديدة جاهزة للدرس.png")).toBe("lessons");
+    expect(placementOf("تسجيل الدرس وإعادة تشغيله من البداية.png")).toBe("lessons");
+    expect(
+      placementOf("عارض جديد للدروس مع امكانية تحديد ملفات الدروس و الصول إليها بسهولة و لا حاجة إلى برنامج PowerPoint.png"),
+    ).toBe("lessons");
+    expect(placementOf("الأشكال الهندسية.png")).toBe("geometry");
+    expect(placementOf("المنقلة والبركار والمسطرة الرقمية  و الكوس.png")).toBe("measurement");
+    expect(placementOf("جداول التحويل المدرسية الكتل والمساحات والسعات.png")).toBe("measurement");
+    expect(placementOf("أدوات الأستاذ.png")).toBe("teacher");
+    expect(placementOf("عجلة الاختيار العشوائي مع استيراد أسماء التلاميذ من Excel CSV.png")).toBe("teacher");
+    expect(placementOf("الستارة اسحب الحواف لكشف المحتوى تدريجياً.png")).toBe("teacher");
+    expect(placementOf("خلفيات متعددة.png")).toBe("lessons");
+    expect(placementOf("استديو معالجة المستندات و الإدراج المباشر على السبورة.png")).toBe("lessons");
+    expect(placementOf("إدراج الجداول و الملاحظات المختلفة و الصور و الفيديوهات.png")).toBe("lessons");
   });
 
   it("uses every screenshot exactly once", () => {
     const files = screenshots.map((s) => s.file);
-    expect(new Set(files).size).toBe(10);
+    expect(new Set(files).size).toBe(13);
   });
 
   it.each<Lang>(["ar", "fr"])("has alt text and a caption for every screenshot in %s", (lang) => {
