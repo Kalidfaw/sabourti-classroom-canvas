@@ -496,6 +496,11 @@ const ar = {
         description:
           "لا تحتاج إلى تثبيت: افتح سبورتي مباشرة في متصفحك على الحاسوب أو الهاتف، بنفس الأدوات والوظائف.",
         cta: "استخدم التطبيق عبر المتصفح",
+        note: {
+          before: "للاستفادة من جميع مزايا ",
+          version: "الإصدار 2.0",
+          after: "، حمّل Sabourti على حاسوبك.",
+        },
       },
       pendingTitle: "الرابط سيُضاف قريباً",
       pendingDescription: "سيظهر خيار التحميل هنا فور توفّر الإصدار الرسمي عبر GitHub Releases.",
@@ -1198,6 +1203,11 @@ const fr: Dictionary = {
         description:
           "Aucune installation : ouvrez Sabourti directement dans votre navigateur, sur ordinateur ou téléphone, avec les mêmes outils et fonctionnalités.",
         cta: "Utiliser l’application dans le navigateur",
+        note: {
+          before: "Pour profiter de toutes les fonctionnalités de ",
+          version: "Sabourti 2.0",
+          after: ", téléchargez la version pour ordinateur.",
+        },
       },
       pendingTitle: "Le lien sera ajouté prochainement",
       pendingDescription:

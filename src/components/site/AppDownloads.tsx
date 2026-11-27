@@ -1,4 +1,4 @@
-import { Clock, Globe, Monitor, Package, AppWindow, Download, Smartphone, type LucideIcon } from "lucide-react";
+import { Clock, Globe, Info, Monitor, Package, AppWindow, Download, Smartphone, type LucideIcon } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { siteConfig, type AppKey, type DownloadInfo } from "@/content/site-config";
@@ -10,7 +10,12 @@ import { SectionHeading } from "./SectionHeading";
 
 type AppDownloadsCopy = Omit<Dictionary["sabourtiApp"]["downloads"], "web"> & {
   android?: { title: string; description: string };
-  web?: { title: string; description: string; cta: string };
+  web?: {
+    title: string;
+    description: string;
+    cta: string;
+    note?: { before: string; version: string; after: string };
+  };
 };
 
 /**
@@ -90,18 +95,28 @@ export function AppDownloads({ app, copy }: { app: AppKey; copy: AppDownloadsCop
                       </div>
                     </div>
 
-                    <div className="mt-5 border-t border-navy-foreground/10 pt-5">
+                    <div className="mt-5 flex flex-col gap-3 border-t border-navy-foreground/10 pt-5 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
                       <Button
                         asChild
                         variant="on-navy"
                         size="xl"
-                        className="h-auto min-h-12 w-full whitespace-normal px-4 py-3 text-center text-sm sm:w-auto sm:px-6 sm:text-base"
+                        className="h-auto min-h-12 w-full shrink-0 whitespace-normal px-4 py-3 text-center text-sm sm:w-auto sm:px-6 sm:text-base"
                       >
                         <a href={web.url}>
                           <Globe aria-hidden="true" />
                           {webCopy.cta}
                         </a>
                       </Button>
+                      {webCopy.note ? (
+                        <p className="flex items-start gap-2 text-xs leading-relaxed text-navy-muted sm:max-w-[55%] sm:text-sm">
+                          <Info className="mt-0.5 size-4 shrink-0 text-turquoise" aria-hidden="true" />
+                          <span>
+                            {webCopy.note.before}
+                            <strong className="font-bold text-navy-foreground">{webCopy.note.version}</strong>
+                            {webCopy.note.after}
+                          </span>
+                        </p>
+                      ) : null}
                     </div>
                   </div>
                 ) : null}
